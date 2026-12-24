@@ -2,7 +2,13 @@
 
 A self-contained educational web simulator demonstrating data structures and optimization for warehouse logistics. It is an independent academic project, not a production industrial controller or an official company portal.
 
-## Run locally
+## Live demo
+
+[**Launch ITCS in your browser**](https://adityarai-2007.github.io/ITCS/)
+
+No installation or local server required.
+
+## Run locally (optional for development)
 
 No dependencies, API key, model download, or backend are required.
 
@@ -10,7 +16,7 @@ No dependencies, API key, model download, or backend are required.
 python -m http.server 8080
 ```
 
-Open [http://localhost:8080](http://localhost:8080). The legacy HTML filename redirects to the new entry point. Serve the directory over HTTP so JavaScript modules load correctly.
+Then open `http://localhost:8080` on the same computer. The legacy HTML filename redirects to the new entry point. Serve the directory over HTTP so JavaScript modules load correctly.
 
 ## Implemented features
 
