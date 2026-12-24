@@ -6,7 +6,7 @@ A self-contained educational web simulator demonstrating data structures and opt
 
 [**Launch ITCS in your browser**](https://adityarai-2007.github.io/ITCS/)
 
-No installation or local server required.
+No installation or local server required. The warehouse starts in autopilot with sample trips; stop it or send your own robot or shipment to take control. The demo never consumes your shipment queue. Autoplay stops while the tab is hidden and respects reduced-motion preferences.
 
 ## Run locally (optional for development)
 
@@ -20,6 +20,7 @@ Then open `http://localhost:8080` on the same computer. The legacy HTML filename
 
 ## Implemented features
 
+- **Interface:** responsive midnight/mint dashboard with accessible motion, live status, animated control feedback and automatic sample trips.
 - **Warehouse:** 14 × 9 map, one simulated AGV, actual Dijkstra shortest paths, route visualization, dynamic obstacle toggling, unreachable-route handling, pause/resume/reset and speed selection.
 - **Dispatch:** Fibonacci min-heap insertion, extract-min and decrease-key; lower scores indicate higher urgency. Invalid, blank, or duplicate shipment IDs are rejected. A dispatched queue item is returned to the queue after an interrupted reload or map reset.
 - **Payload:** 0/1 knapsack dynamic programming with selected-item reconstruction, actual packed weight and maximum value.
